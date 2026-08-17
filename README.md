@@ -8,11 +8,12 @@ An evidence-based travel-planning skill for family trips, road trips, city break
 - Searches current official and reputable sources for schedules, reservations, route times, hotels, food, and image provenance.
 - Optimizes the route for age, walking tolerance, weather, driving time, and hard return deadlines.
 - Produces a practical itinerary with hotels, meals, booking checklists, uncertainty labels, and source credits.
+- Chooses hotel areas before individual properties, compares multiple lodging options, and adds a labeled map showing hotels, nearby attractions/food, parking, and the next-day route.
 - Can deliver a mobile PDF and a WeChat long image when the runtime supports document and image generation.
 
-## Install
+## Install and use
 
-The repository currently keeps `SKILL.md` at the repository root. Choose one of the commands below.
+After the repository is public, the easiest route for Codex is to copy this command into a terminal:
 
 ### GitHub CLI (official)
 
@@ -21,6 +22,8 @@ Install for Codex at user scope:
 ```bash
 gh skill install litiancheng538-design/wechat-travel-guide SKILL.md --agent codex --scope user
 ```
+
+Then restart Codex. In a new chat, say for example: “帮我们一家三口做一份适合发微信的江西自驾攻略，要查真实资料、比较多个酒店区域并画酒店周边地图。” The skill should trigger automatically; you do not need to paste `SKILL.md` into the chat.
 
 Install for Claude Code instead:
 
@@ -38,6 +41,12 @@ The `npx skills` installer supports Codex, Claude Code, Cursor, and other agents
 npx skills add https://raw.githubusercontent.com/litiancheng538-design/wechat-travel-guide/main/SKILL.md --global --agent codex --yes
 ```
 
+If the repository stores the file inside a subfolder, use that folder's raw URL instead:
+
+```bash
+npx skills add https://raw.githubusercontent.com/litiancheng538-design/wechat-travel-guide/main/skills/wechat-travel-guide/SKILL.md --global --agent codex --yes
+```
+
 For Claude Code:
 
 ```bash
@@ -50,6 +59,10 @@ If neither command is available, create a folder named `wechat-travel-guide` ins
 
 Only install skills you have inspected. A skill is executable guidance for an agent and can include scripts or external-tool instructions.
 
+### Manual check after installation
+
+Ask the agent to make a short test plan and check that it asks for missing dates, travelers, transport, walking tolerance, hotel budget, and delivery format. For hotel-heavy trips, the output should choose an area first, compare multiple lodging options, and include labeled maps. If it only names one hotel or gives no map, update the repository version and reinstall/restart the agent.
+
 ## Repository description
 
 > Create evidence-based, family-friendly travel plans and WeChat-ready guide artifacts with verified sources, real image credits, route optimization, hotel and food recommendations, and mobile-friendly layouts.
@@ -60,7 +73,7 @@ Only install skills you have inspected. A skill is executable guidance for an ag
 
 ## Design principles
 
-The skill treats current travel facts as research claims, not background knowledge. It prefers primary sources, labels route times as estimates, never fabricates availability or prices, and keeps the final guide readable on a phone.
+The skill treats current travel facts as research claims, not background knowledge. It prefers primary sources, labels route times as estimates, never fabricates availability or prices, chooses lodging by geographic fit rather than by a single default hotel, and keeps the final guide readable on a phone.
 
 ## Privacy and publishing checklist
 

@@ -18,6 +18,12 @@
       "prompt": "帮我做一份适合发微信群的婺源篁岭攻略，里面放三张真实高清图片，并告诉我每张图来自哪里。",
       "expected_output": "A phone-friendly guide outline using real, traceable images with visible source/author/license credits, plus a warning when reuse rights or image availability need confirmation; no generated image presented as real.",
       "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "一家三口自驾去南昌和婺源四天。请不要只推荐一家酒店：先告诉我们每晚住哪个区域最合适，再给至少三个可比较的酒店选择，并在微信攻略里放南昌酒店区和婺源酒店区的地图，标出附近景点、吃饭的地方、停车和第二天的出发方向。没有实时房态就不要假装有房。",
+      "expected_output": "A family-friendly lodging section that chooses areas before properties, compares at least three options per feasible overnight city, includes labeled maps with nearby attractions/food/parking and next-day route direction, and clearly separates verified facts from availability and price items requiring confirmation.",
+      "files": []
     }
   ]
 }

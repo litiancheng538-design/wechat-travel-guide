@@ -18,6 +18,7 @@ Ask about:
 - **Transport:** self-drive, high-speed rail, public transit, or mixed; vehicle constraints; willingness to change hotels; maximum comfortable driving time per day.
 - **Pace and priorities:** must-see places, interests, disliked activities, indoor/outdoor balance, tolerance for crowds, walking, stairs, heat, and night activities.
 - **Budget and rooms:** approximate total or nightly budget, room count, breakfast, parking, elevator, and whether free cancellation is required.
+- **Hotel location preferences:** whether the group prioritizes being near the main attraction, restaurants/night views, highway access, a railway station, or a quiet area; ask whether a map showing the hotel area and nearby attractions is wanted (default to yes for a family guide).
 - **Food:** allergies, dietary restrictions, spice tolerance, preferred meal style, and whether recommendations should be near each stop.
 - **Delivery:** plain text, Markdown, phone-friendly PDF, WeChat long image, or multiple formats; preferred tone and language.
 
@@ -57,6 +58,16 @@ For every intercity leg, verify:
 
 For every hotel recommendation, verify the exact address, relation to the next day's route, parking, breakfast, check-in/out, elevator, room occupancy, and cancellation policy from an official or reputable booking page. Never claim a room is available without a live availability check. Say “recommended area” when a specific property has not been confirmed.
 
+### Hotel-location and map protocol
+
+Treat lodging as a location decision, not a single-property shopping result. For each overnight city:
+
+1. Choose a recommended **area** first and explain the trade-off: attraction access, food, parking, quietness, and next-day departure route.
+2. Give at least **three concrete options or option types** when current room availability is not checked: one best-fit property, one reliable chain/value alternative, and one budget or scenic alternative. Include the property name, area/address, approximate positioning, and what must be confirmed. Do not invent prices or availability.
+3. Provide a legible map for every requested hotel area. The map should mark the recommended hotel or area, the next day's departure direction, at least two nearby attractions or dining zones, and parking/transport hubs when relevant. Use an authoritative map source or a clearly labeled planning schematic; never imply that a schematic is to scale.
+4. Put the map immediately beside or after the hotel comparison, with a short legend and a note that exact entrances, traffic, and hotel pins must be checked in the user's navigation app before booking.
+5. For self-drive family trips, explicitly compare “stay near attractions” versus “stay near the next day's highway/route,” and state which one wins for this itinerary and why.
+
 For food, use official/local tourism sources or several current reputable references. Recommend dishes and neighborhoods rather than inventing restaurant names, prices, ratings, or “must-order” claims. Mark price ranges as approximate and date them.
 
 ### Image provenance
@@ -94,7 +105,7 @@ Use this structure unless the user requests otherwise:
 2. **Feasibility verdict:** what is realistic, what is tight, and the decision that makes it work.
 3. **Route overview:** day-by-day table with drive time, overnight area, and return buffer.
 4. **Daily plans:** timeline, anchor attractions, rest points, food, parking/transport, and bad-weather fallback.
-5. **Hotels/areas:** one primary area or property plus a backup, with address, parking, breakfast, room notes, and why it fits the next day.
+5. **Hotels/areas:** recommended area first, then at least three concrete properties or option types when feasible, with address, parking, breakfast, room notes, cancellation/availability caveats, why it fits the next day, and a labeled map of the hotel area and nearby attractions.
 6. **Food:** local dishes, practical ordering notes, spice/allergy cautions, and where in the route to eat.
 7. **Booking checklist and budget:** reservations, official links, approximate cost with date, and what must be rechecked before departure.
 8. **Sources and uncertainty:** human-readable URLs, image credits, access date, and explicit “confirm on the day” items.
@@ -122,7 +133,8 @@ Before handing off, check:
 - every embedded real image has a visible credit and a source record;
 - the plan fits the group's age, walking ability, weather, and driving tolerance;
 - hotel details are recommendations, not fabricated availability;
+- each requested hotel area has a location map with a legend, nearby attractions/food, and route direction;
+- the guide gives more than one hotel choice and makes the area trade-off explicit;
 - prices and schedules have a check date;
 - the output opens correctly, is readable on a phone, and contains no personal paths, API keys, or private data;
 - the user receives both the artifact and a short explanation of the key tradeoffs.
-
