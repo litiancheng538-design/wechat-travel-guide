@@ -1,6 +1,6 @@
 ---
 name: wechat-travel-guide
-description: Create evidence-based, family-friendly travel plans and polished WeChat-ready guide artifacts. Use this skill whenever a user asks for a trip itinerary, road trip, city break, family travel plan, hotel-area recommendations, food suggestions, real travel photos, a mobile PDF, or a WeChat long image. The skill must research current web information, verify key facts with primary or authoritative sources, cite real image sources, optimize the route for the travelers' age and pace, and clearly label estimates and uncertainties.
+description: Create evidence-based, family-friendly travel plans and polished WeChat-ready guide artifacts. Trigger whenever the user asks for a trip itinerary, road trip, city break, family travel plan, hotel-area or hotel-map recommendations, food suggestions, real travel photos, a mobile PDF, or a WeChat long image—even if they do not say “skill” or “travel guide.” The skill must research current web information, verify key facts with primary or authoritative sources, compare lodging areas and multiple hotel options, provide labeled nearby maps when lodging is requested, cite real image sources, optimize the route for the travelers' age and pace, and clearly label estimates and uncertainties.
 ---
 
 # WeChat Travel Guide
