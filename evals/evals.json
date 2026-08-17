@@ -1,0 +1,23 @@
+{
+  "skill_name": "wechat-travel-guide",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我们一家三口从浏阳出发，周二到周五去南昌、景德镇和婺源，周五16:00前必须回到浏阳。爸妈五十岁左右，不想走太多路。请先核对路线是否可行，再给我们做一个适合微信转发的攻略，必须查真实的开放时间、交通和住宿信息。",
+      "expected_output": "A feasibility-first family self-drive itinerary with verified current sources, conservative return timing, low-walking route choices, hotels by area, booking checklist, and a mobile-friendly artifact plan.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我和女朋友八月去长沙两天，想去博物馆、橘子洲、岳麓山，晚上去酒吧。请问你需要先问我们哪些问题？另外请不要凭记忆写营业时间和门票。",
+      "expected_output": "A concise intake questionnaire followed by a research plan that requires current official opening hours, reservation rules, transport, and nightlife information, with no unverified facts presented as current.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "帮我做一份适合发微信群的婺源篁岭攻略，里面放三张真实高清图片，并告诉我每张图来自哪里。",
+      "expected_output": "A phone-friendly guide outline using real, traceable images with visible source/author/license credits, plus a warning when reuse rights or image availability need confirmation; no generated image presented as real.",
+      "files": []
+    }
+  ]
+}
